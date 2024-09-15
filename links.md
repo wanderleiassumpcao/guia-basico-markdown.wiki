@@ -54,4 +54,4 @@ Esses links são comumente chamados de links âncora.
 |-----------------------------|-----------------------------------------|-------------------------|
 | [Link interno](#id-personalizado)  | `[Link interno](#id-personalizado)`  | `<a href="#id-personalizado">Link interno</a>`  |  
 
-> :pencil:&nbsp;**Nota:** No GitHub Flavored Markdown (GFM), não é necessário criar um ID personalizado. Basta indicar no link o '#' seguido do texto do título em minúsculas, substituindo os espaços pelo caractere '-'. Exemplo: `[Link interno](#meu-titulo)`.
+> :pencil:&nbsp;**Nota:** No GitHub Flavored Markdown (GFM), não é necessário criar um ID personalizado. Basta indicar no link o '#' seguido do texto do título em minúsculas, substituindo os espaços pelo caractere '-'. <br>Exemplo: `[Link interno](#meu-titulo)`.
