@@ -26,7 +26,7 @@ Este guia de referência é projetado para fornecer uma compreensão introdutór
 Este guia é uma ferramenta essencial para iniciantes de Markdown, fornecendo todas as informações necessárias 
 para criar documentos formatados de forma clara e eficiente.
 
-[1]: <estrutura_de_documento.md>
+[1]: <estrutura_de_documento>
 [2]: <elementos_de_organizacao.md>
 [3]: <estilizacao_de_texto.md>
 [4]: <links_e_midia.md>
