@@ -26,13 +26,13 @@ Sintaxe Markdown:
 
 Minha enciclopédia online favorita é `[Wikipédia](https://www.wikipedia.org "Uma enciclopédia online gratuita")`.
 
-## Vinculação Automática de URL {#vinculacaoautomaticadeurl}
+## Vinculação Automática de URL
 
 Muitos processadores Markdown convertem URLs em links automaticamente.
 
 Se você simplesmente digitar https://www.wikipedia.org, ele será transformado em um link sem precisar usar colchetes ou parênteses.
 
-## Desativação da Vinculação Automática de URL {#desativacaodavinculacaoautomaticadeurl}
+## Desativação da Vinculação Automática de URL
 
 Para evitar que uma URL vire link automaticamente, coloque a URL entre crases.
 
@@ -47,10 +47,11 @@ Para tal, basta incluir o ID entre chaves `{}` na mesma linha do título, inicia
 |-----------------------------|-----------------------------|-------------------------|
 | <h3 id="id-personalizado"> Meu Título </h3> | `### Meu Título {#id-personalizado}`  | `<h3 id="id-personalizado"> Meu Título </h3>` |
 
-
 Para criar links para títulos com IDs personalizados no documento, use um link padrão com um cerquilha `#` seguido do ID do título.
 Esses links são comumente chamados de links âncora.
 
 | Exemplo                     | Sintaxe Markdown                         |  Sintaxe HTML           |
 |-----------------------------|-----------------------------------------|-------------------------|
 | [Link interno](#id-personalizado)  | `[Link interno](#id-personalizado)`  | `<a href="#id-personalizado">Link interno</a>`  |  
+
+> :pencil:&nbsp;**Nota:** No GitHub Flavored Markdown (GFM), não é necessário criar um ID personalizado. Basta indicar no link o '#' seguido do texto do título em minúsculas, substituindo os espaços pelo caractere '-'. Exemplo: `[Link interno](#meu-titulo)`.
