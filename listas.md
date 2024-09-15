@@ -1,9 +1,9 @@
-﻿# Listas {#listas}
+﻿# Listas
 
 Markdown oferece várias maneiras de organizar e estruturar informações por meio de listas, o que é essencial para tornar o conteúdo mais organizado e fácil de seguir. 
 Existem quatro principais tipos de listas suportadas em Markdown: listas ordenadas, listas não ordenadas, listas de definição e listas de tarefas.
 
-## Listas Ordenadas {#listasordenadas}
+## Listas Ordenadas
 
 Em Markdown, listas ordenadas são criadas iniciando cada item com um número seguido de um ponto (`1. Item um`, `2. Item dois`, etc.).
 Os números não precisam estar em ordem numérica, mas a lista deve começar com o número um.
@@ -22,7 +22,7 @@ Para começar um item de lista não ordenada com um número seguido de ponto, us
 | - 2022 teve uma recuperação incrível.    | `- 2022 teve uma recuperação incrível.`        |
 
 
-## Listas Não Ordenadas {#listasnaoordenadas}
+## Listas Não Ordenadas
 
 Em Markdown, a forma mais comum para criar listas não ordenadas é iniciando cada item com um hífen (`-`).  
 
@@ -36,7 +36,7 @@ Indente um ou mais itens para criar uma lista aninhada.
 |:-----------------|:--------------------|
 |  <ul><li>Linguagens de programação<ul><li>Python</li><li>JavaScript</li><li>C++</li></ul></li><li>Linguagens de marcação<ul><li>HTML</li><li>XML</li><li>Markdown</li></ul></li></ul> | `- Linguagens de programação`<br>&nbsp;&nbsp;&nbsp;&nbsp;`- Python`<br>&nbsp;&nbsp;&nbsp;&nbsp;`- JavaScript`<br>&nbsp;&nbsp;&nbsp;&nbsp;`- C++`<br>`- Linguagens de marcação`<br>&nbsp;&nbsp;&nbsp;&nbsp;`- HTML`<br>&nbsp;&nbsp;&nbsp;&nbsp;`- XML`<br>&nbsp;&nbsp;&nbsp;&nbsp;`- Markdown` |
 
-## Adicionando Elementos nas Listas {#adicionandoelementosnaslistas}
+## Adicionando Elementos nas Listas
 
 Para adicionar outro elemento a uma lista, mantendo a continuidade, indente o elemento com quatro espaços ou uma tabulação, 
 conforme mostrado nos exemplos a seguir. Você pode adicionar parágrafos, citações em bloco, blocos de código, imagens ou até mesmo outras listas.
@@ -76,5 +76,5 @@ Você pode aninhar uma lista não ordenada em uma lista ordenada ou vice-versa.
 |:-----------------|:--------------------|
 | <ol><li>Configurar o equipamento.</li><li>Estabelecer a vigília.<ul><li>Analisar movimentos no céu.</li><li>Registrar observações.</li></ul></li><li>Compartilhar as descobertas.</li></ol> | `1. Configurar o equipamento`<br>`2. Estabelecer a vigília`<br>&nbsp;&nbsp;&nbsp;&nbsp;`- Analisar movimentos no céu`<br>&nbsp;&nbsp;&nbsp;&nbsp;`- Registrar observações`<br>`3. Compartilhar as descobertas` |
 
-:leftwards_arrow_with_hook:&nbsp;[Voltar ao topo](#listas)
+
 

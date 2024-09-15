@@ -1,4 +1,4 @@
-﻿# Estilização de Texto {#estilizacaodetexto}
+﻿# Estilização de Texto
 
 A estilização de texto é importante para melhorar a legibilidade e a clareza do documento, permitindo que os escritores enfatizem e destaquem partes importantes do conteúdo.  
 
@@ -7,7 +7,7 @@ as possibilidades de formatação se expandem ainda mais.
 
 Aqui estão alguns dos principais elementos de estilização de texto disponíveis em Markdown:
 
-## Ênfase {#enfase}
+## Ênfase
 
 Você pode adicionar ênfase ao texto deixando-o em negrito ou itálico.
 
@@ -44,7 +44,7 @@ Para aplicar negrito e itálico no meio de uma palavra, adicione três asterisco
 | Esta é uma ***palavra*** em negrito e itálico. | `Esta é uma ***palavra*** em negrito e itálico.` |
 | Este é uma p***arte*** de uma palavra em negrito e itálico. | `Este é uma p***arte*** de uma palavra em negrito e itálico.` |
 
-## Tachado {#tachado}
+## Tachado
 
 Para tachar palavras, use dois símbolos de til (`~~`) antes e depois delas.
 
@@ -53,7 +53,7 @@ Para tachar palavras, use dois símbolos de til (`~~`) antes e depois delas.
 | ~~Texto removido.~~ Agora, o texto atualizado. | `~~Texto removido.~~ Agora, o texto atualizado.` |
 
 
-## Destaque {#destaque}
+## Destaque
 
 Alguns processadores Markdown permitem grifar texto. Use dois sinais de igual (`==`) antes e depois das palavras.
 
@@ -63,4 +63,3 @@ Alguns processadores Markdown permitem grifar texto. Use dois sinais de igual (`
 
 > :pencil:&nbsp;**Nota:** Como alternativa, você pode usar a tag HTML `<mark>`.
 
-:leftwards_arrow_with_hook:&nbsp;[Voltar ao topo](#estilizacaodetexto)

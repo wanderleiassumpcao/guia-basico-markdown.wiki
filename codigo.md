@@ -1,10 +1,10 @@
-﻿# Código {#codigo}
+﻿# Código
 
 Markdown é amplamente utilizado para a documentação técnica, tutoriais e blogs, especialmente quando se trata de conteúdo relacionado a programação. 
 Dois dos elementos mais importantes para apresentar código em Markdown são o código inline e os blocos de código. 
 Esses elementos permitem que você destaque e organize trechos de código de maneira clara e eficaz.
 
-## Código Inline {#codigoinline}
+## Código Inline
 
 Para indicar uma palavra ou frase como código, coloque-a entre acentos graves (`).
 
@@ -13,7 +13,7 @@ Para indicar uma palavra ou frase como código, coloque-a entre acentos graves (
 | Na linha de comando digite `dir /s` | Na linha de comando digite \`dir /s` |
 
 
-## Blocos de Código {#blocosdecodigo}
+## Blocos de Código
 
 Para criar blocos de código, indente cada linha do bloco com pelo menos quatro espaços ou uma tabulação.
 
@@ -116,9 +116,3 @@ você pode escapá-la colocando a palavra ou frase entre dois acentos graves dup
 | Exemplo                        | Sintaxe Markdown                        |
 |:-------------------------------|:----------------------------------------|
 | ``Se `flag` for verdadeiro.``  | \`\`Se \`flag\` for verdadeiro.\`\`     |
-
-
-
-:leftwards_arrow_with_hook:&nbsp;[Voltar ao topo](#codigo)
-
-[1]: <caracteres_especiais_e_html.md#caracteresdeescape>

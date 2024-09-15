@@ -76,7 +76,7 @@ O resultado será:
 > Texto citação parágrafo 2
 >> Texto citação aninhada
 
-> :pencil:&nbsp;**Nota:** Citações em bloco podem incluir outros elementos em Markdown, como [estilização de texto][1] e [elementos de organização][2]. Nem todos os elementos são compatíveis — você precisará experimentar para ver quais funcionam.
+> :pencil:&nbsp;**Nota:** Citações em bloco podem incluir outros elementos em Markdown, como [estilização de texto](estilizacao_de_texto) e [elementos de organização](elementos_de_organizacao). Nem todos os elementos são compatíveis — você precisará experimentar para ver quais funcionam.
 
 ## Notas de Rodapé
 
@@ -116,10 +116,3 @@ Caractere que você pode escapar:
 | \.        | ponto                         |
 | \!        | ponto de exclamação           |
 | \|        | barra vertical                |
-
-
-:leftwards_arrow_with_hook:&nbsp;[Voltar ao topo](#estruturadedocumento) 
-
-[1]: <estilizacao_de_texto.md>
-[2]: <elementos_de_organizacao.md>
-[3]: <https://stackoverflow.com/questions/4823468/comments-in-markdown>

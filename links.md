@@ -1,9 +1,9 @@
-﻿# Links {#links}
+﻿# Links
 
 Os elementos de links em Markdown facilitam a navegação e a acessibilidade do conteúdo, permitindo que os leitores acessem recursos externos importantes e naveguem rapidamente por diferentes seções de um documento. 
 Ao dominar esses recursos, você pode criar documentos mais interativos e fáceis de usar, melhorando a experiência geral do usuário.
 
-## Hyperlinks {#hyperlinks}
+## Hyperlinks
 
 Para criar um link externo, coloque o texto entre colchetes (ex.: `[Wikipédia]`) e a URL entre parênteses (ex.: `(https://www.wikipedia.org)`).
 
@@ -38,7 +38,7 @@ Para evitar que uma URL vire link automaticamente, coloque a URL entre crases.
 
 	`https://www.wikipedia.org`
 
-## Links internos (IDs de Títulos) {#linksinternos}
+## Links internos (IDs de Títulos)
 
 Alguns processadores de Markdown permitem adicionar IDs personalizados a títulos, o que facilita a criação de links diretos.
 Para tal, basta incluir o ID entre chaves `{}` na mesma linha do título, iniciando com cerquilha `#`. 
@@ -54,5 +54,3 @@ Esses links são comumente chamados de links âncora.
 | Exemplo                     | Sintaxe Markdown                         |  Sintaxe HTML           |
 |-----------------------------|-----------------------------------------|-------------------------|
 | [Link interno](#id-personalizado)  | `[Link interno](#id-personalizado)`  | `<a href="#id-personalizado">Link interno</a>`  |  
-
-:leftwards_arrow_with_hook:&nbsp;[Voltar ao topo](#links)
