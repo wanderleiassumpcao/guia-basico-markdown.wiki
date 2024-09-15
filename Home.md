@@ -18,7 +18,7 @@ O principal objetivo do Markdown é fornecer uma forma simples de estilizar text
 
 Este guia de referência é projetado para fornecer uma compreensão introdutória de Markdown, abordando todos os aspectos essenciais da linguagem. Aqui, você encontrará:
 
-- **[Estrutura de Documento][1]**: Como criar títulos, parágrafos, quebras de linha, citações e outros elementos de texto.
+- **[Estrutura de Documento](estrutura_de_documento)**: Como criar títulos, parágrafos, quebras de linha, citações e outros elementos de texto.
 - **[Elementos de Organização][2]**: Como destacar trechos de código, criar listas e tabelas.
 - **[Estilização de Texto][3]**: Como aplicar ênfase, negrito, itálico e outros estilos ao texto.
 - **[Links e Mídia][4]**: Como inserir hyperlinks, imagens e vídeos em seus documentos.
