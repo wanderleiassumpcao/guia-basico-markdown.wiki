@@ -20,7 +20,7 @@ Este guia de referência é projetado para fornecer uma compreensão introdutór
 
 - **[Estrutura de Documento](Estrutura-de-Documento)**: Como criar títulos, parágrafos, quebras de linha, citações e outros elementos de texto.
 - **[Elementos de Organização](Elementos-de-Organização)**: Como destacar trechos de código, criar listas e tabelas.
-- **[Estilização de Texto](Estilizacao-de-Texto)**: Como aplicar ênfase, negrito, itálico e outros estilos ao texto.
+- **[Estilização de Texto](Estilização-de-Texto)**: Como aplicar ênfase, negrito, itálico e outros estilos ao texto.
 - **[Links e Mídia](Links-e-Mídia)**: Como inserir hyperlinks, imagens e vídeos em seus documentos.
 
 Este guia é uma ferramenta essencial para iniciantes de Markdown, fornecendo todas as informações necessárias 
