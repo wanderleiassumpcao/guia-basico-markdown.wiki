@@ -3,6 +3,6 @@ A utilização de links e imagens em documentos Markdown não só enriquece o co
 Links facilitam a navegação e a referência, imagens aprimoram a compreensão visual e a estética. 
 Juntos, esses elementos tornam os documentos mais completos, informativos e atraentes, atendendo às diversas necessidades e preferências dos leitores.
 
-- **[Links](links)**: Como criar links externos e internos para facilitar a navegação e referência dentro do documento.
-- **[Imagens](imagens)**: Como inserir imagens, adicionar legendas, e ajustar o tamanho para melhor apresentação visual.
+- **[Links](Links)**: Como criar links externos e internos para facilitar a navegação e referência dentro do documento.
+- **[Imagens](Imagens)**: Como inserir imagens, adicionar legendas, e ajustar o tamanho para melhor apresentação visual.
 
