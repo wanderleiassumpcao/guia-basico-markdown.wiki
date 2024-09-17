@@ -1,5 +1,4 @@
-﻿# Links
-
+﻿
 Os elementos de links em Markdown facilitam a navegação e a acessibilidade do conteúdo, permitindo que os leitores acessem recursos externos importantes e naveguem rapidamente por diferentes seções de um documento. 
 Ao dominar esses recursos, você pode criar documentos mais interativos e fáceis de usar, melhorando a experiência geral do usuário.
 

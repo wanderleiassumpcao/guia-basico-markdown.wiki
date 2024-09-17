@@ -1,5 +1,4 @@
-﻿# Tabelas
-
+﻿
 Esses elementos avançados em Markdown proporcionam flexibilidade e poder para estruturar documentos de maneira eficaz. 
 Permitem uma apresentação mais clara e organizada de dados tabulares, melhorando a compreensão e a usabilidade do conteúdo. 
 Além disso, o uso de TOC facilita a navegação em documentos extensos, tornando a experiência do usuário mais agradável e produtiva.

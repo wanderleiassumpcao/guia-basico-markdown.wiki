@@ -1,5 +1,4 @@
-﻿# Listas
-
+﻿
 Markdown oferece várias maneiras de organizar e estruturar informações por meio de listas, o que é essencial para tornar o conteúdo mais organizado e fácil de seguir. 
 Existem quatro principais tipos de listas suportadas em Markdown: listas ordenadas, listas não ordenadas, listas de definição e listas de tarefas.
 

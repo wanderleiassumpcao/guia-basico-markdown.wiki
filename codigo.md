@@ -1,5 +1,4 @@
-﻿# Código
-
+﻿
 Markdown é amplamente utilizado para a documentação técnica, tutoriais e blogs, especialmente quando se trata de conteúdo relacionado a programação. 
 Dois dos elementos mais importantes para apresentar código em Markdown são o código inline e os blocos de código. 
 Esses elementos permitem que você destaque e organize trechos de código de maneira clara e eficaz.

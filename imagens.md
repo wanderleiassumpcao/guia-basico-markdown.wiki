@@ -1,5 +1,4 @@
-﻿# Imagens
-
+﻿
 As imagens desempenham um papel importante na comunicação visual, tornando o conteúdo mais atraente, compreensível e memorável para os leitores. 
 Ao utilizar corretamente os elementos de imagens em Markdown, você pode melhorar significativamente a qualidade estética e informativa de seus documentos, 
 artigos ou publicações online.

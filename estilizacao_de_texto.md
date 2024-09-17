@@ -1,5 +1,4 @@
-﻿# Estilização de Texto
-
+﻿
 A estilização de texto é importante para melhorar a legibilidade e a clareza do documento, permitindo que os escritores enfatizem e destaquem partes importantes do conteúdo.  
 
 Markdown oferece uma base simples e eficaz para estilização de texto, e com o uso de HTML e extensões, 

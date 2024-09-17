@@ -1,4 +1,3 @@
-# Estrutura de Documento
 
 Uma boa estruturação do documento é crucial para a clareza e a acessibilidade do conteúdo. 
 Títulos bem organizados, parágrafos claramente definidos, e o uso apropriado de quebras de linha, linhas horizontais, e citações em bloco tornam o documento mais fácil de ler e entender. 

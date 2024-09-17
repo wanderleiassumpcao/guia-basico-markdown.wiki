@@ -1,5 +1,4 @@
-﻿# Links e Mídia
-
+﻿
 A utilização de links e imagens em documentos Markdown não só enriquece o conteúdo, mas também melhora a experiência do usuário. 
 Links facilitam a navegação e a referência, imagens aprimoram a compreensão visual e a estética. 
 Juntos, esses elementos tornam os documentos mais completos, informativos e atraentes, atendendo às diversas necessidades e preferências dos leitores.
