@@ -3,7 +3,7 @@ Markdown é uma linguagem de marcação leve e intuitiva, projetada para ser fá
 
 Ao dominar esses elementos de organização, você pode criar documentos Markdown que são não apenas informativos, mas também visualmente claros e bem estruturados, atendendo às necessidades dos seus leitores de maneira eficaz.
 
-- **[Código](codigo)**: Como criar blocos de código formatados e destacar trechos de código de acordo com a linguagem utilizada.
-- **[Listas](listas)**: Como criar listas ordenadas e não ordenadas, utilizar listas de definição e de tarefas.
-- **[Tabelas](tabelas)**: Como criar tabelas, alinhar colunas, e aplicar formatação ao texto dentro das células.
+- **[Código](Código)**: Como criar blocos de código formatados e destacar trechos de código de acordo com a linguagem utilizada.
+- **[Listas](Listas)**: Como criar listas ordenadas e não ordenadas, utilizar listas de definição e de tarefas.
+- **[Tabelas](Tabelas)**: Como criar tabelas, alinhar colunas, e aplicar formatação ao texto dentro das células.
 
