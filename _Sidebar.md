@@ -1,5 +1,5 @@
 - [Home](Home)
 - [Estrutura de Documento](Estrutura-de-Documento)
-- [Elementos de Organização](Elementos de Organização)
-- [Estilização de Texto](Estilização de Texto)
-- [Links e Mídia](Links e Mídia)
+- [Elementos de Organização](Elementos-de-Organização)
+- [Estilização de Texto](Estilização-de-Texto)
+- [Links e Mídia](Links-e-Mídia)
