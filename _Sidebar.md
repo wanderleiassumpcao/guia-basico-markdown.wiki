@@ -9,6 +9,7 @@
     - [Caracteres de Escape](Estrutura-de-Documento#caracteres-de-escape)    
 - [Elementos de Organização](Elementos-de-Organização)
     - [Código](Código)
+        - [Código Inline](Código#código-inline)
     - [Listas](Listas)
     - [Tabelas](Tabelas)
 - [Estilização de Texto](Estilização-de-Texto)
