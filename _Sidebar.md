@@ -1,7 +1,4 @@
-<figure>
-	<img src=".\images\markdown-mark-white.svg" alt="Markdown" width="60" height="60">
-	<figcaption>Markdown</figcaption>
-</figure>
+<img src=".\images\markdown-mark-white.svg" alt="Markdown" width="60" height="60">
 
 - [Home](Home)
     - [Propósito](Home#propósito)
