@@ -1,5 +1,5 @@
 <figure>
-	<img src=".\images\markdown-mark-white.svg" alt="Markdown" width="60" height="60">alternativo">
+	<img src=".\images\markdown-mark-white.svg" alt="Markdown" width="60" height="60">
 	<figcaption>Markdown</figcaption>
 </figure>
 
