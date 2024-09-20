@@ -30,7 +30,7 @@
     - [Links](Links)
         - [Hyperlinks](Links#Hyperlinks)
         - [Vinculação Automática de URL](Links#vinculação-automática-de-url)
-        - [Links internos (IDs de Títulos)](Links#links-internos-\(ids-de-títulos\))
+        - [Links internos (IDs de Títulos)](Links#links-internos-ids-de-títulos)
     - [Imagens](Imagens)
         - [Inserindo Imagens](Imagens#inserindo-imagens)
         - [Legendas de Imagens](Imagens#legendas-de-imagens)
