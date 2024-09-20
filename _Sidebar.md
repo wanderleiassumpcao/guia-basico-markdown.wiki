@@ -1,4 +1,4 @@
-![Markdown](./images/markdown_logo_03.png)
+<img src="markdown-mark-white.svg" width="100" height="100">
 
 - [Home](Home)
     - [Propósito](Home#propósito)
