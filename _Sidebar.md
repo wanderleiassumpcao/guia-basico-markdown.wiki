@@ -1,3 +1,5 @@
+![Markdown](./images/markdown_logo_03.png)
+
 - [Home](Home)
     - [Propósito](Home#propósito)
     - [Características Principais](Home#características-principais)
