@@ -23,7 +23,7 @@ Para começar um item de lista não ordenada com um número seguido de ponto, us
 
 ## Listas Não Ordenadas
 
-Em Markdown, a forma mais comum para criar listas não ordenadas é iniciando cada item com um hífen (`-`).  
+Em Markdown, a forma mais comum de criar listas não ordenadas é começando cada item com um hífen (`-`). Também é possível usar asteriscos (`*`) ou sinais de mais (`+`).
 
 | Exemplo de Lista | Sintaxe em Markdown |
 |:-----------------|:--------------------|
