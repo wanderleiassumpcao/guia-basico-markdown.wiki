@@ -23,5 +23,3 @@ Este guia de referência é projetado para fornecer uma compreensão introdutór
 - **[Estilização de Texto](Estilização-de-Texto)**: Como aplicar ênfase, negrito, itálico e outros estilos ao texto.
 - **[Links e Mídia](Links-e-Mídia)**: Como inserir hyperlinks, imagens e vídeos em seus documentos.
 
-Este guia é uma ferramenta essencial para iniciantes de Markdown, fornecendo todas as informações necessárias 
-para criar documentos formatados de forma clara e eficiente.
