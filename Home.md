@@ -23,3 +23,13 @@ Este guia de referência é projetado para fornecer uma compreensão introdutór
 - **[Estilização de Texto](Estilização-de-Texto)**: Como aplicar ênfase, negrito, itálico e outros estilos ao texto.
 - **[Links e Mídia](Links-e-Mídia)**: Como inserir hyperlinks, imagens e vídeos em seus documentos.
 
+💡 **Explore o Markdown**  
+
+Através do sumário na lateral direita, você também pode navegar pelos tópicos e conhecer a sintaxe básica da linguagem.  
+
+Se quiser ir além e aprender estratégias e dicas para dominar o Markdown no dia a dia, recomendo meu eBook:  
+
+📖 **Guia de Sobrevivência Markdown: Estratégias e dicas para conquistar a terra do texto simples**  
+
+Disponível na Amazon: [link](https://a.co/d/3XkA6bO).
+
